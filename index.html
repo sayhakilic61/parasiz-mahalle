@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Kimsenin para ödemediği bir mahalle: kim neyi verebilir, neye ihtiyacı var? Yardım çemberlerini bulur.">
+<title>Parasız Mahalle</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <h1>Parasız Mahalle</h1>
+  <p>Sen birine yardım edersin, o başkasına, sonuncusu da sana. Kimse para ödemez, kimse borçlu kalmaz.</p>
+</header>
+<main>
+  <section class="score" aria-live="polite"><div><b id="s-two"></b><span>kişi, yalnızca ikili takasla</span></div><div class="win"><b id="s-ring"></b><span id="s-lab"></span></div></section>
+  <div class="ctl"><label for="len">Bir çemberde en çok <output id="len-o">3</output> kişi</label><input id="len" type="range" min="2" max="5" value="3"><p id="proof"></p></div>
+  <section id="rings" aria-label="Bulunan çemberler"></section>
+  <section class="two">
+    <div><h2>Çember bekleyenler</h2><ul id="outside"></ul></div>
+    <div><h2>Mahallede eksik olan</h2><p id="missing"></p></div>
+  </section>
+  <section>
+    <h2>Kendi mahalleni kur</h2>
+    <p>Her satıra bir kişi: <strong>Ad | verebildikleri | ihtiyaçları</strong>. Birden fazlasını virgülle ayır.</p>
+    <textarea id="src" rows="14" spellcheck="false" aria-label="Mahalle listesi"></textarea>
+    <p id="msg" role="status"></p>
+    <button id="copy" type="button">Sonucu mesaj olarak kopyala</button> <button id="reset" type="button">Örneğe dön</button>
+    <p class="soft">Liste yalnızca bu tarayıcıda saklanır, hiçbir yere gönderilmez. Tanımadığın biriyle buluşacaksan kalabalık bir yer seç, yanına birini al.</p>
+  </section>
+</main>
+<script src="src/engine.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

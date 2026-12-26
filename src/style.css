@@ -1,0 +1,21 @@
+/* Mahalle şenliği afişi: pembe zemin, düz renkli büyük diskler. Her çember bir renk. */
+:root { --bg: #ffc9d8; --ink: #3b0a2a; --soft: #74405f; --card: #ffe4ec; color-scheme: light; }
+* { box-sizing: border-box; min-width: 0; } [hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+header, main { max-width: 1160px; margin: 0 auto; padding: 0 18px; } header { padding-top: clamp(28px, 6vw, 64px); }
+h1 { font-size: clamp(2.7rem, 12vw, 7rem); line-height: .9; letter-spacing: -.05em; font-weight: 850; margin: 0 0 18px; }
+header p { font-size: clamp(1.1rem, 3vw, 1.4rem); max-width: 34em; margin: 0 0 28px; } h2 { font-size: 1.5rem; letter-spacing: -.02em; margin: 0 0 8px; }
+.score { display: grid; grid-template-columns: 1fr 1.6fr; gap: 12px; } .score div { background: var(--card); border-radius: 14px; padding: 16px 18px; } .score .win { background: var(--ink); color: #fff; }
+.score b { display: block; font-size: clamp(2.8rem, 13vw, 5.6rem); line-height: .95; letter-spacing: -.05em; font-variant-numeric: tabular-nums; } .score span { font-size: 1rem; }
+.ctl { margin: 20px 0 8px; max-width: 560px; } .ctl label { font-weight: 700; } .ctl input { width: 100%; height: 44px; accent-color: var(--ink); } #proof { margin: 0; min-height: 1.5em; color: var(--soft); }
+#rings { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 8px 16px; margin: 12px 0 44px; }
+.ring { margin: 0; } .ring svg { width: 100%; max-width: 480px; display: block; margin: 0 auto; }
+.disc { fill: var(--c); } .way { fill: none; stroke: var(--ink); stroke-width: 3; } .arrow { fill: var(--ink); } .who { fill: #fff; stroke: var(--ink); stroke-width: 3; } .dot { fill: var(--ink); }
+.name { font-size: 19px; font-weight: 750; fill: var(--ink); } .gift { font-size: 14px; font-weight: 600; text-anchor: middle; fill: var(--on); }
+.c0 { --c: #0f7b6c; --on: #fff; } .c1 { --c: #ffb000; --on: #3b0a2a; } .c2 { --c: #2f43d6; --on: #fff; } .c3 { --c: #e8431f; --on: #fff; } .c4 { --c: #7a2ea0; --on: #fff; }
+details { text-align: center; } summary { cursor: pointer; padding: 10px; font-weight: 600; } figcaption { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+button { font: inherit; font-weight: 700; min-height: 46px; padding: 8px 16px; border: 2px solid var(--ink); border-radius: 10px; background: transparent; color: var(--ink); cursor: pointer; } #copy { background: var(--ink); color: #fff; margin: 0 6px 8px 0; }
+:focus-visible { outline: 4px solid #2f43d6; outline-offset: 2px; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px 40px; margin-bottom: 44px; } ul { list-style: none; margin: 0; padding: 0; } li { padding: 8px 0; border-bottom: 1px solid #d98fab; }
+textarea { width: 100%; font: 16px/1.6 ui-monospace, Menlo, Consolas, monospace; color: var(--ink); background: var(--card); border: 2px solid var(--ink); border-radius: 10px; padding: 12px; resize: vertical; }
+#msg { min-height: 1.5em; font-weight: 600; } .soft { color: var(--soft); max-width: 44em; margin: 14px 0 60px; }
